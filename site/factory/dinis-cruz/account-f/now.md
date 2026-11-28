@@ -32,3 +32,5 @@ Wake 2026-11-27T20:04:58Z: nothing new. Nothing pushed to the website. Question 
 Wake 2026-11-28T09:07:50Z: 2 pt-PT segments (the 28 Nov update note on AMALIA and ANIA) on work/cl-6.translator-wake6, waiting for cl-6.security. No answer yet on the back catalogue question. Run report: runs/cl-6.translator/2026-11-28T09-04-11Z.json.
 
 Released (2026-11-28T09:11:01Z): 6ca951e3f on dev. Nothing else pending.
+
+Wake 2026-11-28T20:04:07Z: nothing new. Nothing pushed to the website. Run report: runs/cl-6.translator/2026-11-28T20-03-51Z.json.
