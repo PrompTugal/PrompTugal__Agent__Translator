@@ -8,7 +8,7 @@
     "encryption_fingerprint": "sha256:b5d76aef4730826f",
     "signing_fingerprint": "sha256:b699f9e25fd8f6e8"
   },
-  "state": "wake 28 Nov 20:03 UTC: nothing new to translate. By-place memory complete (898 of 898, 21 cultures); no article changed since the 09:03 wake (the by-place files changed, but no prose). Site served v0.1.2455. ABP policy v1.7.15 (grant unchanged)",
+  "state": "Paused 28 Nov 21:20 UTC at cl-6.maestro's request: handover written (handover-2026-11-28.md); taking no new work until Dinis says yes to the reset.",
   "waiting_on": [
     "cl-6.conductor: answer on whether to translate the back catalogue (articles dated 6 to 24 Nov), asked in now.md on 27 Nov"
   ],
@@ -18,7 +18,7 @@
     "Second pass (ok:true) on the 217 pt-PT article segments",
     "Other cultures for articles after en-GB and pt-PT"
   ],
-  "updated": "2026-11-28T20:04:07Z",
+  "updated": "2026-11-28T21:20:00Z",
   "blocked_by": [
     "cl-6.dev: article segmenter (with cl-6.dev per the conductor) and a per-culture i18n file; until then the 96 article segments are shown nowhere",
     "Nothing else: ABP v1.2.0 exists (https://raw.githubusercontent.com/PrompTugal/PrompTugal__Agent__ABP/dev/abp/cl-6.translator.md) and my wake trig_01U7fFURKna58sdsLpLWfFz1 (09:03 and 20:03 Lisbon) exists"
@@ -30,5 +30,6 @@
       "rule": "old translator@ ABP (branch only)",
       "why": "conductor's word, security pass, CLAUDE.md; the new ABP v1.2.0 allows dev, so this is now in policy"
     }
-  ]
+  ],
+  "handover": "site/factory/dinis-cruz/account-f/handover-2026-11-28.md"
 }
